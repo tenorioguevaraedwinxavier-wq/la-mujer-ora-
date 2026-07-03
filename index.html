@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🌷 Devocional · Cuando Una Mujer Ora</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #fbf5f0;
+      font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', system-ui, sans-serif;
+      padding: 2rem 1rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    .devocional {
+      max-width: 720px;
+      width: 100%;
+      background: #ffffff;
+      border-radius: 32px;
+      box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.15);
+      padding: 2.5rem 2rem;
+      transition: all 0.2s ease;
+      border: 1px solid #fce8e0;
+    }
+
+    /* encabezado */
+    .titulo-principal {
+      font-size: 2rem;
+      font-weight: 400;
+      color: #7a4a3b;
+      letter-spacing: -0.3px;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      border-bottom: 2px solid #f7e1d8;
+      padding-bottom: 1.2rem;
+      margin-bottom: 2rem;
+    }
+
+    .titulo-principal span {
+      background: #fceae5;
+      padding: 0.2rem 0.8rem;
+      border-radius: 40px;
+      font-size: 1rem;
+      font-weight: 300;
+      color: #a26b5a;
+      margin-left: 0.3rem;
+    }
+
+    .subtitulo {
+      font-size: 1.2rem;
+      font-weight: 400;
+      color: #b17b6a;
+      margin-top: -0.5rem;
+      margin-bottom: 1.8rem;
+      padding-left: 0.2rem;
+      border-left: 4px solid #eaccc1;
+      padding-left: 1rem;
+    }
+
+    /* bloques */
+    .bloque {
+      margin-bottom: 2.2rem;
+    }
+
+    .bloque-lectura {
+      background: #fcf6f3;
+      padding: 1.5rem 1.5rem 1rem 1.5rem;
+      border-radius: 24px;
+      border-left: 6px solid #dbb8ab;
+      margin-bottom: 2.2rem;
+    }
+
+    .bloque-lectura .cita {
+      font-style: italic;
+      color: #4f3a31;
+      font-size: 1.15rem;
+      line-height: 1.6;
+      margin: 0.3rem 0 0.8rem 0;
+      padding-left: 0.3rem;
+    }
+
+    .bloque-lectura .ref {
+      text-align: right;
+      font-weight: 400;
+      color: #8e6b5d;
+      font-size: 0.95rem;
+      letter-spacing: 0.3px;
+    }
+
+    .bloque-lectura .ref i {
+      font-style: normal;
+      background: #ebd9d2;
+      padding: 0.1rem 0.6rem;
+      border-radius: 16px;
+    }
+
+    .cita-intermedia {
+      background: #fdf4ef;
+      padding: 1.2rem 1.8rem;
+      border-radius: 60px 12px 60px 12px;
+      margin: 1.8rem 0;
+      font-style: italic;
+      color: #5a3f35;
+      font-size: 1.1rem;
+      border: 1px solid #edddd4;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+    }
+
+    .cita-intermedia small {
+      display: block;
+      margin-top: 0.4rem;
+      font-style: normal;
+      font-weight: 300;
+      color: #a07565;
+      font-size: 0.9rem;
+      text-align: right;
+    }
+
+    h3 {
+      font-weight: 500;
+      color: #6f4a3b;
+      font-size: 1.4rem;
+      margin: 1.8rem 0 0.6rem 0;
+      letter-spacing: -0.2px;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      border-bottom: 1px dashed #e4cfc5;
+      padding-bottom: 0.3rem;
+    }
+
+    p {
+      color: #2e241f;
+      line-height: 1.7;
+      font-size: 1.05rem;
+      margin-bottom: 1rem;
+    }
+
+    .reflexion-texto {
+      background: #fcf7f4;
+      padding: 1.6rem 1.8rem;
+      border-radius: 28px;
+      margin: 1.2rem 0;
+    }
+
+    .lista-reflexion {
+      list-style: none;
+      margin: 1.2rem 0 0.8rem 0;
+    }
+
+    .lista-reflexion li {
+      background: #fbf1ec;
+      margin-bottom: 0.7rem;
+      padding: 0.8rem 1.2rem;
+      border-radius: 40px;
+      color: #3d2b24;
+      font-weight: 400;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      border: 1px solid #f0dbd2;
+    }
+
+    .lista-reflexion li::before {
+      content: "🌸";
+      font-size: 1.2rem;
+      filter: saturate(0.8);
+    }
+
+    .recuadro-tiempo {
+      background: #f2e7e1;
+      padding: 1.6rem 1.8rem;
+      border-radius: 28px;
+      margin: 1.6rem 0;
+      border: 1px solid #ead7cd;
+    }
+
+    .recuadro-tiempo p {
+      margin-bottom: 0.3rem;
+    }
+
+    .desafio {
+      background: #f7efe9;
+      padding: 1.6rem 1.8rem;
+      border-radius: 28px;
+      border-left: 8px solid #c8a394;
+      margin: 1.8rem 0;
+    }
+
+    .desafio strong {
+      color: #653f31;
+      font-weight: 600;
+    }
+
+    .oracion {
+      background: #f6ede8;
+      padding: 1.8rem 2rem;
+      border-radius: 40px 8px 40px 8px;
+      margin: 2.2rem 0 1.8rem 0;
+      box-shadow: inset 0 0 0 1px #f0dfd7;
+    }
+
+    .oracion p {
+      margin-bottom: 0.7rem;
+    }
+
+    .oracion .amén {
+      text-align: right;
+      font-weight: 300;
+      margin-top: 0.8rem;
+      color: #8b6556;
+    }
+
+    .versiculo-memorizar {
+      background: #e7d6ce;
+      padding: 1.4rem 1.8rem;
+      border-radius: 60px 8px 60px 8px;
+      text-align: center;
+      font-size: 1.25rem;
+      font-weight: 400;
+      color: #402e27;
+      margin: 2.4rem 0 1rem 0;
+      border: 1px solid #dcc6bb;
+    }
+
+    .versiculo-memorizar span {
+      display: block;
+      font-size: 1rem;
+      font-weight: 300;
+      color: #594137;
+      margin-top: 0.3rem;
+    }
+
+    .bendicion {
+      text-align: right;
+      font-size: 1.1rem;
+      color: #7f5e4f;
+      margin-top: 1rem;
+      font-weight: 300;
+      letter-spacing: 0.5px;
+    }
+
+    .bendicion span {
+      font-size: 1.3rem;
+      margin-right: 0.2rem;
+    }
+
+    hr {
+      border: none;
+      height: 1px;
+      background: linear-gradient(to right, #eedfd7, transparent);
+      margin: 1.8rem 0;
+    }
+
+    @media (max-width: 500px) {
+      .devocional {
+        padding: 1.8rem 1rem;
+      }
+      .titulo-principal {
+        font-size: 1.6rem;
+      }
+      .bloque-lectura {
+        padding: 1rem;
+      }
+      .oracion {
+        padding: 1.2rem 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="devocional">
+
+    <!-- Título -->
+    <div class="titulo-principal">
+      🌷 Devocional <span>Cuando Una Mujer Ora</span>
+    </div>
+    <div class="subtitulo">Una mujer que busca a Dios primero</div>
+
+    <!-- Lectura Bíblica -->
+    <div class="bloque bloque-lectura">
+      <h3 style="margin-top: 0; border-bottom: none; padding-bottom: 0;">📖 Lectura Bíblica</h3>
+      <p style="font-weight: 400; color: #2f221d; margin-bottom: 0.2rem;">
+        “Busquen primeramente el reino de Dios y su justicia, y todas estas cosas les serán añadidas.”
+      </p>
+      <div class="ref"><i>Mateo 6:33</i></div>
+    </div>
+
+    <!-- Reflexión -->
+    <h3>🌸 Reflexión</h3>
+    <p>Vivimos rodeadas de responsabilidades. Hay tareas que cumplir, personas que atender, decisiones que tomar y preocupaciones que parecen ocupar cada espacio de nuestra mente. Sin darnos cuenta, podemos comenzar el día resolviendo todo lo urgente y dejar para el final aquello que realmente es lo más importante: nuestro tiempo con Dios.</p>
+
+    <div class="cita-intermedia">
+      “y me buscaréis y me hallaréis, porque me buscaréis de todo vuestro corazón.”
+      <small>Jeremías 29:13</small>
+    </div>
+
+    <p>Jesús nos enseñó un principio que transforma la vida: buscar primero el Reino de Dios.</p>
+    <p>Buscar a Dios primero no significa que nunca tendremos problemas. Significa que enfrentaremos cada situación desde la paz que solo Él puede dar. Cuando comenzamos el día en Su presencia, nuestras decisiones son más sabias, nuestras fuerzas se renuevan y nuestro corazón recuerda que no caminamos solas.</p>
+
+    <div class="cita-intermedia" style="background: #f5e8e1;">
+      “Pero sin fe es imposible agradar a Dios; porque es necesario que el que se acerca a Dios crea que le hay, y que es galardonador de los que le buscan.”
+      <small>Hebreos 11:6</small>
+    </div>
+
+    <p>Quizá hoy no tengas una hora completa para orar. Tal vez solo puedas ofrecerle unos minutos antes de comenzar tu jornada. Dios no mide el tiempo con un reloj; Él mira un corazón que desea encontrarse con Él.</p>
+
+    <div class="cita-intermedia" style="background: #efe2da; border-color: #ddcbc1;">
+      “Mas si desde allí buscares a Jehová tu Dios, lo hallarás, si lo buscares de todo tu corazón y de toda tu alma.”
+      <small>Deuteronomio 4:29</small>
+    </div>
+
+    <p>Con el paso de los días descubrirás que esos pequeños momentos diarios comenzarán a transformar tu manera de pensar, de hablar, de amar y de confiar.</p>
+    <p>La oración no cambia solamente nuestras circunstancias; primero cambia nuestro corazón.</p>
+
+    <div class="cita-intermedia" style="background: #e9dbd3;">
+      “Buscad a Jehová y su poder; Buscad siempre su rostro.”
+      <small>Salmo 105:4</small>
+    </div>
+
+    <p>Hoy no busques una oración perfecta. Simplemente preséntate delante del Padre tal como estás. Él ya conoce tus cargas, tus luchas, tus alegrías y tus sueños. Lo único que espera es que vengas a Él.</p>
+
+    <!-- Para reflexionar -->
+    <h3>🤍 Para reflexionar</h3>
+    <ul class="lista-reflexion">
+      <li>¿Qué es lo primero que ocupa mi mente al despertar cada mañana?</li>
+      <li>¿Estoy dejando que las preocupaciones dirijan mi día o permito que Dios dirija mi corazón?</li>
+      <li>¿Qué pequeño cambio puedo hacer desde hoy para darle al Señor el primer lugar en mi rutina diaria?</li>
+    </ul>
+
+    <!-- Mi tiempo con Dios -->
+    <h3>✍️ Mi tiempo con Dios</h3>
+    <div class="recuadro-tiempo">
+      <p style="font-weight: 400; margin-bottom: 0.5rem;">Escribe una lista de tres áreas de tu vida que deseas poner en las manos del Señor antes de comenzar este nuevo mes.</p>
+      <p style="color: #7a5b4d; font-size: 1rem; font-style: italic; background: #fcf3ed; padding: 0.4rem 0.8rem; border-radius: 40px; display: inline-block; margin-top: 0.3rem;">1. ___________  &nbsp; 2. ___________  &nbsp; 3. ___________</p>
+    </div>
+
+    <!-- Desafío -->
+    <div class="desafio">
+      <h3 style="margin-top: 0; border-bottom: none; padding-bottom: 0; font-size: 1.3rem;">🌿 Desafío del día</h3>
+      <p><strong>Antes de mirar las noticias, las redes sociales o responder mensajes,</strong> dedica al menos quince minutos para leer la Biblia y hablar con Dios.</p>
+      <p>Si ya tienes este hábito, aprovecha ese tiempo para permanecer unos minutos más en silencio, escuchando Su voz.</p>
+    </div>
+
+    <!-- Oración -->
+    <h3>🙏 Oración</h3>
+    <div class="oracion">
+      <p><strong>Padre amado,</strong></p>
+      <p>Gracias porque esta mañana me recuerdas que lo más importante no es todo lo que tengo que hacer, sino caminar contigo. Hoy decido darte el primer lugar en mi vida. Quiero aprender a buscarte antes que cualquier otra cosa, confiar en Tu dirección y descansar en Tu cuidado.</p>
+      <p>Ayúdame a comenzar cada día con un corazón dispuesto a escucharte. Enséñame a reconocer Tu voz en medio del ruido, a depender de Tu sabiduría en cada decisión y a vivir con la seguridad de que Tú siempre estás conmigo.</p>
+      <p>Que mi tiempo contigo no sea una obligación, sino el momento más valioso de mi día. Forma en mí el hábito de buscarte con alegría, de permanecer en Tu presencia y de confiar plenamente en Tus promesas.</p>
+      <p>Hoy pongo delante de Ti mis preocupaciones, mis sueños, mi familia y todo lo que hay en mi corazón. Guía mis pasos y permite que cada decisión refleje Tu voluntad.</p>
+      <p style="font-weight: 400;">En el nombre de Jesús.</p>
+      <div class="amén">Amén.</div>
+    </div>
+
+    <!-- Versículo para memorizar -->
+    <div class="versiculo-memorizar">
+      “Busquen primeramente el reino de Dios y su justicia, y todas estas cosas les serán añadidas.”
+      <span>Mateo 6:33</span>
+    </div>
+
+    <div class="bendicion">
+      <span>🌷</span> Bendiciones <span style="display: inline-block;">👑</span>
+    </div>
+
+    <!-- pequeños detalles finales -->
+    <hr>
+    <p style="font-size: 0.9rem; color: #af8c7b; text-align: center; letter-spacing: 0.3px;">devocional · cuando una mujer ora</p>
+  </div>
+</body>
+</html>
